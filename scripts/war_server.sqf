@@ -227,12 +227,13 @@ fnc_warStartRandomSkirmish = {
 fnc_srvSendOpforReinforcements = {
     params ["_mode", "_targetPos", "_caller"];
     if (isNull _caller) exitWith {};
+    // Gecersiz hedef: fonksiyondan cik (else blogu icindeki exitWith sadece o blogdan cikardi)
+    if (_mode != "PLAYER_SQUAD" && {count _targetPos < 2}) exitWith {};
 
     private _spawnPos = [];
     if (_mode == "PLAYER_SQUAD") then {
         _spawnPos = (getPosATL _caller) getPos [12, (getDir _caller) + 180];
     } else {
-        if (count _targetPos < 2) exitWith {};
         _spawnPos = [_targetPos getPos [140, random 360], 0, 40, 2, 0, 0.5, 0] call BIS_fnc_findSafePos;
         if (count _spawnPos < 2) then { _spawnPos = _targetPos getPos [140, random 360]; };
     };

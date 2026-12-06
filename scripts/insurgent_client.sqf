@@ -50,10 +50,13 @@ fnc_insApplyCivilianSanction = {
     private _civ = INS_NearbyCivCache param [_idx, objNull];
     if (isNull _civ || {!alive _civ}) exitWith { hint "Secili sivil artik mevcut degil!"; };
 
+    // NOT: exitWith bir if-then blogu icinde sadece o blogdan cikar; bu yuzden once ayri bir kontrol yapilir
+    // (eski surumde "zaten vergi alindi" uyarisindan sonra bile remoteExec calisip ikinci vergi tahsil ediyordu)
+    if (_sanctionType == "TAX" && {_civ getVariable ["INS_Taxed", false]}) exitWith {
+        hint "Bu sivilden zaten bolge vergisi tahsil edildi!";
+    };
+
     if (_sanctionType == "TAX") then {
-        if (_civ getVariable ["INS_Taxed", false]) exitWith {
-            hint "Bu sivilden zaten bolge vergisi tahsil edildi!";
-        };
         _civ setVariable ["INS_Taxed", true, true];
         private _money = player getVariable ["RP_Money", 2500];
         player setVariable ["RP_Money", _money + 350, true];
@@ -102,7 +105,7 @@ fnc_cltAddVbiedAction = {
 
 fnc_insInitControls = {
     player addAction [
-        "<t color='#FF7733' size='1.15'>[GELISMIS ORGUT & SIVIL YAPTIRIM MENUSU (Num 4)]</t>",
+        "<t color='#FF7733' size='1.15'>[GELISMIS ORGUT &amp; SIVIL YAPTIRIM MENUSU (Num 4)]</t>",
         { [] call fnc_insOpenDialog; },
         nil,
         107.6,

@@ -90,19 +90,41 @@ fnc_srvPlantCrop = {
     };
 
     private _plants = [];
+    // Bu bitki adlari CfgVehicles'ta degil (CfgNonAIVehicles / arazi nesnesi) oldugu icin createVehicle
+    // "Cannot create non-ai vehicle" hatasi veriyordu. Model yolu config'ten okunur:
+    // once createVehicle denenir, olmazsa createSimpleObject ile ayni model olusturulur.
     private _bushModels = ["Land_b_neriumO2d_F", "Land_b_ficusC2d_F", "Land_t_pinusN2s_F", "Land_b_thistle_thorn_green"];
-    private _validBush = "Land_b_neriumO2d_F";
+    private _validBush = "";
+    private _bushIsVehicle = false;
+    private _bushModelPath = "";
     {
-        if (isClass (configFile >> "CfgVehicles" >> _x)) exitWith { _validBush = _x; };
+        private _cls = _x;
+        if (isClass (configFile >> "CfgVehicles" >> _cls) && {getNumber (configFile >> "CfgVehicles" >> _cls >> "scope") >= 1}) exitWith {
+            _validBush = _cls;
+            _bushIsVehicle = true;
+            _bushModelPath = getText (configFile >> "CfgVehicles" >> _cls >> "model");
+        };
+        if (isClass (configFile >> "CfgNonAIVehicles" >> _cls)) exitWith {
+            _validBush = _cls;
+            _bushModelPath = getText (configFile >> "CfgNonAIVehicles" >> _cls >> "model");
+        };
     } forEach _bushModels;
 
     private _startZ = -0.85 + (0.85 * (_initialGrowth / 100));
     private _offsets = [[-1.2, -1.2, _startZ], [1.2, -1.2, _startZ], [-1.2, 1.2, _startZ], [1.2, 1.2, _startZ]];
     {
         private _pPos = [(_pos select 0) + (_x select 0), (_pos select 1) + (_x select 1), _x select 2];
-        private _plant = createVehicle [_validBush, [_pos select 0, _pos select 1, 0], [], 0, "CAN_COLLIDE"];
-        _plant setPosATL _pPos;
-        _plants pushBack _plant;
+        private _plant = objNull;
+        if (_bushIsVehicle) then {
+            _plant = createVehicle [_validBush, [_pos select 0, _pos select 1, 0], [], 0, "CAN_COLLIDE"];
+        };
+        if (isNull _plant && {_bushModelPath != ""}) then {
+            _plant = createSimpleObject [_bushModelPath, ATLToASL _pPos];
+        };
+        if (!isNull _plant) then {
+            _plant setPosATL _pPos;
+            _plants pushBack _plant;
+        };
     } forEach _offsets;
 
     private _centerObj = createVehicle ["Land_WaterBarrel_F", _pos, [], 0, "CAN_COLLIDE"];

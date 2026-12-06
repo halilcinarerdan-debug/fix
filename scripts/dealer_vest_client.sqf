@@ -204,7 +204,7 @@ fnc_cltRegisterCivilianMeetup = {
 
     // Sivil alicinin uzerine bulusma & ticaret aksiyonu ekle
     _buyer addAction [
-        format ["<t color='#44FF66' size='1.25'>[Siville Bulus & Ticareti Yap (%1x %2 -> +$%3)]</t>", _wQty, _wLbl, _offerPrice],
+        format ["<t color='#44FF66' size='1.25'>[Siville Bulus &amp; Ticareti Yap (%1x %2 -> +$%3)]</t>", _wQty, _wLbl, _offerPrice],
         {
             params ["_target", "_caller", "_actionId", "_args"];
             _args params ["_meetId", "_wType", "_wLbl", "_wQty", "_offerPrice", "_mkrName", "_wp"];
@@ -286,7 +286,7 @@ fnc_dlvCancelSelectedMeetup = {
 
 fnc_dlvInitControls = {
     player addAction [
-        "<t color='#FF3344' size='1.15'>[CANLI BOMBA YELEGI & SIVIL TICARET BULUSMA PANELI (Num 7)]</t>",
+        "<t color='#FF3344' size='1.15'>[CANLI BOMBA YELEGI &amp; SIVIL TICARET BULUSMA PANELI (Num 7)]</t>",
         { [] call fnc_dlvOpenDialog; },
         nil,
         107.1,

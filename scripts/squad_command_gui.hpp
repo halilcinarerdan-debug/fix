@@ -1,8 +1,8 @@
 // ============================================================================
-// DETAYLI TAKIM & GRUP KOMUTA MENUSU ([Num 7]) - IDD: 99700 (v53)
+// DETAYLI TAKIM & GRUP KOMUTA MENUSU ([Num 7]) - IDD: 99710 (v53)
 // ============================================================================
 class SQCMD_CommandDialog {
-    idd = 99700;
+    idd = 99710;
     movingEnable = 1;
     enableSimulation = 1;
 

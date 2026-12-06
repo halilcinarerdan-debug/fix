@@ -92,7 +92,7 @@ fnc_zeusInitControls = {
     [player, false] remoteExec ["fnc_srvAssignZeusToPlayer", 2];
 
     player addAction [
-        "<t color='#FFD700' size='1.18'>[ZEUS KOMUTA & TANRI MODU MENUSU (Num 0)]</t>",
+        "<t color='#FFD700' size='1.18'>[ZEUS KOMUTA &amp; TANRI MODU MENUSU (Num 0)]</t>",
         { [] call fnc_zeusOpenDialog; },
         nil,
         108,

@@ -115,7 +115,7 @@ class DRONE_ControlDialog {
         };
 
         class BtnAltitudeMode: SBX_RscButton {
-            idc = -1;
+            idc = 99931;
             x = 0.51;
             y = 0.350;
             w = 0.33;

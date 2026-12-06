@@ -226,7 +226,11 @@ fnc_droneFireAtAim = {
         };
     };
 
-    playSound3D [_soundPath, player, false, getPosASL player, 1.4, 1.0, 50];
+    // RPT: "Sound: Error: File: ...Missile_AA_01.wss / Missile_AT_02.wss / cannon_120mm_shot_01.wss not found"
+    // (silah tablosundaki 3 ses dosyasi vanilla'da yok). Dosya yoksa ses atlanir, hata spam'i yazilmaz.
+    if (_soundPath != "" && {fileExists _soundPath}) then {
+        playSound3D [_soundPath, player, false, getPosASL player, 1.4, 1.0, 50];
+    };
     addCamShake [1.2, 0.18, 18];
 };
 

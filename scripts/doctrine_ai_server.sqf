@@ -108,12 +108,16 @@ fnc_srvTryPlantOpforRoadIED = {
     if (({ (_x distance2D _roadPos) < 85 } count allPlayers) > 0) exitWith {};
     if (({ (_x distance2D _roadPos) < 60 } count DOCTRINE_PlantedIEDs) > 0) exitWith {};
 
-    private _iedClasses = ["IEDLandSmall_Remote_Ammo", "IEDUrbanSmall_Remote_Ammo"];
+    // createMine CfgVehicles (mayin nesne sinifi) ister; "*_Remote_Ammo" adlari CfgAmmo'dadir
+    // (RPT: "No entry CfgVehicles.IEDLandSmall_Remote_Ammo" - mayin hic olusmuyordu)
+    private _iedClasses = ["IEDLandSmall_F", "IEDUrbanSmall_F"] select { isClass (configFile >> "CfgVehicles" >> _x) };
+    if (_iedClasses isEqualTo []) exitWith {};
     private _iedType = selectRandom _iedClasses;
     private _iedPos = _roadPos getPos [1.2 + random 2.5, random 360];
     _iedPos set [2, 0];
 
     private _ied = createMine [_iedType, _iedPos, [], 0];
+    if (isNull _ied) exitWith {};
     east revealMine _ied;
     DOCTRINE_PlantedIEDs pushBack _ied;
 

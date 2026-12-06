@@ -279,7 +279,7 @@ fnc_cltAddCiaActions = {
     params ["_agent"];
     if (isNull _agent) exitWith {};
     _agent addAction [
-        "<t color='#33CCFF' size='1.2'>[CIA Ajanindan Silah Kasasi Al & Takas Yap (Num 5)]</t>",
+        "<t color='#33CCFF' size='1.2'>[CIA Ajanindan Silah Kasasi Al &amp; Takas Yap (Num 5)]</t>",
         { [] call fnc_opsOpenDialog; },
         nil,
         120,
@@ -344,7 +344,7 @@ fnc_opsOpenDialog = {
 
 fnc_opsInitControls = {
     player addAction [
-        "<t color='#FF5555' size='1.18'>[MORAL, EV BOMBALAMA, CANLI BOMBA, CIA & BLUFOR US (Num 5)]</t>",
+        "<t color='#FF5555' size='1.18'>[MORAL, EV BOMBALAMA, CANLI BOMBA, CIA &amp; BLUFOR US (Num 5)]</t>",
         { [] call fnc_opsOpenDialog; },
         nil,
         107.4,

@@ -163,7 +163,7 @@ fnc_specStartSelected = {
 
 fnc_specInitControls = {
     player addAction [
-        "<t color='#33CCFF' size='1.15'>[BLUFOR & OPFOR Ozel Kuvvetler / VIP Paneli (Num 8)]</t>",
+        "<t color='#33CCFF' size='1.15'>[BLUFOR &amp; OPFOR Ozel Kuvvetler / VIP Paneli (Num 8)]</t>",
         { [] call fnc_specOpenDialog; },
         nil,
         106.5,

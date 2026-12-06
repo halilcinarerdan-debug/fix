@@ -259,7 +259,7 @@ fnc_realisticTracerToggle = {
 
 fnc_realisticTracerInitControls = {
     player addAction [
-        "<t color='#FF5533'>[Gercekci Tracer & Duman Efekti Ac/Kapat (Num +)]</t>",
+        "<t color='#FF5533'>[Gercekci Tracer &amp; Duman Efekti Ac/Kapat (Num +)]</t>",
         { [] call fnc_realisticTracerToggle; },
         nil,
         83,

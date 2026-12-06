@@ -1,8 +1,8 @@
 // ============================================================================
-// TAKTIKSEL ANIMASYON & WEAPON CQB STANCE PANELI ([Num 9]) - IDD: 99800
+// TAKTIKSEL ANIMASYON & WEAPON CQB STANCE PANELI ([Num 9]) - IDD: 99810
 // ============================================================================
 class TANIM_StanceDialog {
-    idd = 99800;
+    idd = 99810;
     movingEnable = 1;
     enableSimulation = 1;
 

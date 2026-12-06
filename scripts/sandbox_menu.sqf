@@ -18,9 +18,9 @@ fnc_cltAddRescueAction = {
     params ["_hostage", ["_isVip", false]];
     if (isNull _hostage) exitWith {};
     private _label = if (_isVip) then {
-        "<t color='#33CCFF' size='1.2'>[VIP Hedefi Kurtar & Guvenli Bolgeye Gotur]</t>"
+        "<t color='#33CCFF' size='1.2'>[VIP Hedefi Kurtar &amp; Guvenli Bolgeye Gotur]</t>"
     } else {
-        "<t color='#00FF66' size='1.15'>[Rehineyi Kurtar & Coz]</t>"
+        "<t color='#00FF66' size='1.15'>[Rehineyi Kurtar &amp; Coz]</t>"
     };
 
     _hostage addAction [
@@ -357,7 +357,7 @@ fnc_cltSetupEvacFlightActions = {
     SBX_ActiveEvacHeli = _heli;
 
     player addAction [
-        "<t color='#00FFCC' size='1.1'>[Grubu Helikoptere Bindir & Hedef Sec]</t>",
+        "<t color='#00FFCC' size='1.1'>[Grubu Helikoptere Bindir &amp; Hedef Sec]</t>",
         {
             params ["_target", "_caller", "_actionId"];
             private _heli = SBX_ActiveEvacHeli;
@@ -371,6 +371,10 @@ fnc_cltSetupEvacFlightActions = {
                 } forEach (units group player);
                 if (vehicle player == player) then {
                     player moveInCargo _heli;
+                    // Yolcu koltugu dolu/uygun degilse herhangi bir bos koltuga bin
+                    if (vehicle player == player) then {
+                        player moveInAny _heli;
+                    };
                 };
                 ["EVAC_DEST"] call fnc_cltSelectMapTarget;
             };
@@ -474,7 +478,7 @@ fnc_sbxOpenDialog = {
 
 fnc_sbxInitControls = {
     player addAction [
-        "<t color='#FF4444' size='1.15'>[KOMUTA & CATISMA BOLGE ELE GECIRME PANELI (Num 1)]</t>",
+        "<t color='#FF4444' size='1.15'>[KOMUTA &amp; CATISMA BOLGE ELE GECIRME PANELI (Num 1)]</t>",
         { ["SECTORS"] call fnc_sbxOpenDialog; },
         nil,
         107,

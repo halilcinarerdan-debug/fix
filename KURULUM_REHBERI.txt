@@ -1,4 +1,55 @@
 ============================================================================
+GUNCELLEME NOTLARI (v55 - RPT ANALIZI: HATA DUZELTMELERI & HELIKOPTER INIS):
+============================================================================
+(Arma3_x64_2026-12-06_03-49-55.rpt dosyasi incelenerek hazirlanmistir)
+
+1. MENU BASLIKLARINDAKI "&" HATASI (RPT'de ~112.000 "Unknown entity" satiri):
+   - addAction basliklari yapilandirilmis metindir; icindeki "&" bir HTML varligi
+     (&amp; gibi) baslangici sayiliyor ve her karede hata yaziliyordu (log sismesi,
+     menu basliklarinin yarida kesilmesi). 15 baslikta "&" -> "&amp;" yapildi.
+
+2. HELIKOPTER INIS (scripts\heli_evac.sqf) - YENIDEN YAZILDI:
+   - Inis kontrolu else{} icindeki exitWith ile yapiliyordu; exitWith sadece o bloktan
+     cikar, dongu bitmiyordu -> "inis yapti" geri cagrisi (binis aksiyonu, ekibi
+     indirme, kalkis) hic calismiyordu. Artik bayrak tabanli.
+   - `land` komutu her 0.25 sn'de tekrarlaniyordu (havada asili kalma nedeni); simdi
+     bir kez verilir, ilerleme yoksa 10 sn arayla tazelenir.
+   - Hedefte forEach (crew _heli) ile disableAI uygulaniyordu; helikopterdeki oyuncu
+     ekibi kalici pasif kaliyordu. Artik sadece helikopterin kendi murettebati etkilenir.
+   - Ekibi indirme (moveOut) sunucudan veriliyordu; her birim artik kendi sahibinde indirilir.
+   - Kademeli kurtarma: dikey inis destegi (25 sn) -> son care yere yerlestirme (70 sn);
+     kisa atlayis / yerde sikisma durumlarinda dongu kilitlenmez.
+   - RPT'ye "[EVAC] ..." satirlari yazilir (ucus, inis emri, INDI, emniyet) - sorun surerse
+     bu satirlari paylasin.
+
+3. SUNUCU/GOREV HATALARI:
+   - cartel_server.sqf: tarla bitkileri "Cannot create non-ai vehicle" hatasiyla olusmuyordu
+     (arazi nesnesi sinifi); model yolu okunup createSimpleObject ile olusturuluyor.
+   - doctrine_ai_server.sqf: EYP createMine'a CfgAmmo adi veriliyordu (mayin hic
+     olusmuyordu); dogru CfgVehicles siniflari (IEDLandSmall_F / IEDUrbanSmall_F) kullanildi.
+   - zeus_server.sqf: her 8 sn'de allMissionObjects "All" tum curator'lara yeniden
+     gonderiliyordu (CPU/ag yuku + "Ref to nonnetwork object" spam'i). Yerel nesneler
+     filtrelendi, sadece yeni nesneler 15 sn'de bir eklenir.
+   - insurgent_client.sqf: "zaten vergi alindi" uyarisindan sonra bile ikinci vergi
+     tahsil ediliyordu (exitWith kapsam hatasi) - duzeltildi.
+   - war_server.sqf: gecersiz hedefte fonksiyon yarim calisiyordu - erken cikis eklendi.
+   - drone_gunship_client.sqf: vanilla'da olmayan 3 ses dosyasi icin "File not found"
+     hatasi - fileExists korumasi eklendi.
+
+4. ARAYUZ:
+   - idd cakismalari giderildi: Takim Komuta 99700 -> 99710, Taktiksel Animasyon 99800 -> 99810
+     (Specops/Zeus ile ayni idd'yi paylasiyorlardi).
+   - Drone panelindeki irtifa dugmesinin idc'si (99931) eksikti, eklendi.
+   - description.ext'e class Header eklendi ("Missing description.ext::Header" uyarisi).
+
+NOT: RPT'deki "hgun_G17_black_F" (mission.sqm / mod kaynakli olmasi muhtemel; betiklerde gecmiyor),
+"Tried to create local-only container with backpacks", "Ref to nonnetwork object Agent",
+ACE/CUP "Attempt to override final function" gibi satirlar bu gorev betiklerinden
+kaynaklanmiyor (mod tarafi). Ayrica log'un son ~27 dakikasinda FPS sabit 19'da kalmis;
+yuk cok dusuk oldugu icin bu, betik degil oyun penceresinin odaktan cikmasi / arka plana
+dusmesi gibi goruntu tarafli bir nedene benziyor.
+
+============================================================================
 GUNCELLEME NOTLARI (v54 - KASK/ZIRH BALISTIK SISTEMI & VANILLA HELI INIS):
 ============================================================================
 1. KASK & ZIRH BALISTIK KORUMA SISTEMI (scripts\ballistic_armor.sqf):

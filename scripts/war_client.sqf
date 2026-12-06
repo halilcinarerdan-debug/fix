@@ -168,7 +168,7 @@ fnc_warOpenDialog = {
 
 fnc_warInitControls = {
     player addAction [
-        "<t color='#FF6633' size='1.15'>[CEPHE & OPFOR YARDIM KUVVETI PANELI (Num 6)]</t>",
+        "<t color='#FF6633' size='1.15'>[CEPHE &amp; OPFOR YARDIM KUVVETI PANELI (Num 6)]</t>",
         { [] call fnc_warOpenDialog; },
         nil,
         107.3,

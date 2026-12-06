@@ -8,6 +8,13 @@ if (!isServer) exitWith {};
 
 ZEUS_CuratorModules = createHashMap;
 
+// Zeus'a sadece AGDA KAYITLI nesneler verilir. createVehicleLocal ile olusturulan yerel nesneler
+// (ACE arsenal yardimci helipad'i vb.) netId "0:0" dondurur; bunlar curator'a eklenince RPT'de
+// "Ref to nonnetwork object ... Land_HelipadEmpty_F" satirlari her ~8 sn'de bir tekrar yaziliyordu.
+fnc_srvZeusEditableObjects = {
+    (allMissionObjects "All") select { !isNull _x && {(netId _x) != "0:0"} }
+};
+
 // Oyuncuya tam yetkili Curator (Zeus) modulu ata ve arayuzu acmasini sagla
 fnc_srvAssignZeusToPlayer = {
     params ["_caller", ["_openInterface", true]];
@@ -38,7 +45,7 @@ fnc_srvAssignZeusToPlayer = {
         _curator addCuratorAddons _allAddons;
 
         // Haritadaki mevcut tum objeleri Zeus duzenlemesine ac
-        _curator addCuratorEditableObjects [allMissionObjects "All", true];
+        _curator addCuratorEditableObjects [[] call fnc_srvZeusEditableObjects, true];
 
         // Sinirsiz puan & hizli duzenleme
         _curator setCuratorCoef ["place", 0];
@@ -54,7 +61,7 @@ fnc_srvAssignZeusToPlayer = {
     // Mevcut atamayi sifirlayip yeniden bagla (JIP/Respawn sonrasi garanti)
     unassignCurator _curator;
     _caller assignCurator _curator;
-    _curator addCuratorEditableObjects [allMissionObjects "All", true];
+    _curator addCuratorEditableObjects [[] call fnc_srvZeusEditableObjects, true];
 
     if (_openInterface) then {
         [_curator] remoteExec ["fnc_cltOpenZeusCamera", _caller];
@@ -149,12 +156,17 @@ fnc_srvZeusQuickAction = {
 };
 
 // Yeni olusturulan birimleri periyodik olarak tum Zeus modullerine tanit
+// (eskiden her 8 sn'de tum nesneler tekrar tekrar gonderiliyordu -> gereksiz CPU / ag yuku + RPT spam'i)
 [] spawn {
     while {true} do {
-        sleep 8;
+        sleep 15;
         if (count allCurators > 0) then {
+            private _objs = [] call fnc_srvZeusEditableObjects;
             {
-                _x addCuratorEditableObjects [allMissionObjects "All", true];
+                private _new = _objs - (curatorEditableObjects _x);
+                if (count _new > 0) then {
+                    _x addCuratorEditableObjects [_new, true];
+                };
             } forEach allCurators;
         };
     };

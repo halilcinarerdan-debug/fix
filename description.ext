@@ -1,3 +1,10 @@
+// RPT: "Mission ...: Missing 'description.ext::Header'" uyarisini giderir (MP mission listesi basligi)
+class Header {
+    gameType = Coop;
+    minPlayers = 1;
+    maxPlayers = 32;
+};
+
 author = "Gokhan";
 onLoadName = "AFGANISTAN SIMULATOR - SEFROU-RAMAL";
 onLoadMission = "Sahara DLC Catisma Bolge Ele Gecirme, Cift Tarafli Ozel Kuvvetler & Zeus Altyapi";

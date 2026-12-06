@@ -264,7 +264,7 @@ fnc_crtPurchaseSelectedMerc = {
 
 fnc_crtInitControls = {
     player addAction [
-        "<t color='#55FF55' size='1.15'>[KENEVIR & UYUSTURUCU / SAHARA MILIS MENUSU (Num 3)]</t>",
+        "<t color='#55FF55' size='1.15'>[KENEVIR &amp; UYUSTURUCU / SAHARA MILIS MENUSU (Num 3)]</t>",
         { [] call fnc_crtOpenDialog; },
         nil,
         107.8,

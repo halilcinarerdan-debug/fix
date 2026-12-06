@@ -32,7 +32,7 @@ TANIM_Catalog = [
 ];
 
 fnc_tanimUpdateHud = {
-    private _disp = findDisplay 99800;
+    private _disp = findDisplay 99810;
     if (isNull _disp) exitWith {};
     (_disp displayCtrl 99801) ctrlSetText format [
         "  Aktif Durus / Animasyon: %1  |  Hizli Iptal: Hareket Et (W/A/S/D) veya 'DURUSU SIFIRLA'",
@@ -42,7 +42,7 @@ fnc_tanimUpdateHud = {
 
 fnc_tanimOpenDialog = {
     createDialog "TANIM_StanceDialog";
-    private _disp = findDisplay 99800;
+    private _disp = findDisplay 99810;
     if (isNull _disp) exitWith {};
 
     private _lb = _disp displayCtrl 99810;
@@ -63,7 +63,7 @@ fnc_tanimOpenDialog = {
 fnc_tanimOnSelect = {
     params ["_ctrl", "_sel"];
     if (_sel < 0 || {_sel >= count TANIM_Catalog}) exitWith {};
-    private _disp = findDisplay 99800;
+    private _disp = findDisplay 99810;
     if (isNull _disp) exitWith {};
     private _desc = (TANIM_Catalog select _sel) select 4;
     (_disp displayCtrl 99815) ctrlSetText _desc;
@@ -119,7 +119,7 @@ fnc_tanimApplyIndex = {
 
 fnc_tanimApplySelected = {
     params [["_closeAfter", false]];
-    private _disp = findDisplay 99800;
+    private _disp = findDisplay 99810;
     if (isNull _disp) exitWith {};
     private _lb = _disp displayCtrl 99810;
     private _sel = lbCurSel _lb;
@@ -152,7 +152,7 @@ fnc_tanimApplyToSquadCQB = {
 
 fnc_tanimInitControls = {
     player addAction [
-        "<t color='#FFCC33' size='1.1'>[Taktiksel Animasyon & Weapon CQB Paneli (Num 9)]</t>",
+        "<t color='#FFCC33' size='1.1'>[Taktiksel Animasyon &amp; Weapon CQB Paneli (Num 9)]</t>",
         { [] call fnc_tanimOpenDialog; },
         nil,
         95.5,
@@ -169,7 +169,7 @@ fnc_tanimInitControls = {
         params ["_ctrl", "_dik"];
         // DIK_NUMPAD9 = 73
         if (_dik == 73 && {alive player}) then {
-            if (isNull (findDisplay 99800)) then {
+            if (isNull (findDisplay 99810)) then {
                 [] call fnc_tanimOpenDialog;
             } else {
                 closeDialog 0;

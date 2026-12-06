@@ -25,7 +25,7 @@ fnc_sqcmdOpenDialog = {
 };
 
 fnc_sqcmdRefreshList = {
-    private _disp = findDisplay 99700;
+    private _disp = findDisplay 99710;
     if (isNull _disp) exitWith {};
 
     private _lb = _disp displayCtrl 99710;
@@ -113,13 +113,13 @@ fnc_sqcmdCycleSuppressDuration = {
 };
 
 fnc_sqcmdSelectAll = {
-    private _disp = findDisplay 99700;
+    private _disp = findDisplay 99710;
     if (isNull _disp) exitWith {};
     (_disp displayCtrl 99710) lbSetCurSel 0;
 };
 
 fnc_sqcmdGetTargetUnits = {
-    private _disp = findDisplay 99700;
+    private _disp = findDisplay 99710;
     private _aiUnits = (units group player) select { !isPlayer _x && {alive _x} };
     if (isNull _disp) exitWith { _aiUnits };
 
@@ -681,7 +681,7 @@ fnc_sqcmdInitControls = {
     SQCMD_KeyHandler = (findDisplay 46) displayAddEventHandler ["KeyDown", {
         params ["_ctrl", "_dik"];
         if (_dik == 71 && {alive player}) exitWith {
-            if (isNull (findDisplay 99700)) then {
+            if (isNull (findDisplay 99710)) then {
                 [] call fnc_sqcmdOpenDialog;
             } else {
                 closeDialog 0;
