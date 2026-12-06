@@ -1,0 +1,345 @@
+============================================================================
+GUNCELLEME NOTLARI (v54 - KASK/ZIRH BALISTIK SISTEMI & VANILLA HELI INIS):
+============================================================================
+1. KASK & ZIRH BALISTIK KORUMA SISTEMI (scripts\ballistic_armor.sqf):
+   - Tum oyuncular ve tum yapay zeka (AI) birimleri icin otomatik calisir.
+   - Balistik kaski (FAST, ACH, ECH, 6B47 vb.) olan hedefler kafa isabetinde
+     tek mermide olmez; kask zirh sinifina gore darbe sogurulur (bere, sapka,
+     sarik veya kasksiz hedefler normal hasar alir).
+   - Balistik plakali yelek (Plate Carrier, IOTV, 6B45 vb.) giyen hedefler
+     govde/gogus isabetlerinde plaka seviyesine gore korunur; yeleksiz veya
+     sadece hucum yelekli hedefler daha hizli hasar alir.
+
+2. VANILLA HELIKOPTER STABILIZASYONU & HER ARAZIYE OTOMATIK INIS (scripts\heli_evac.sqf):
+   - Ucus esnasinda helikopterin fizigine mudahale eden yapay hiz/egim zorlamasi
+     kaldirildi; helikopter oyunun dogal (vanilla) ucus fizigiyle ucar.
+   - Inis sirasinda duz veya engebeli arazi fark etmeksizin secilen noktaya
+     otomatik alcalir, havada asili kalmaz ve arazi egimine (surfaceNormal)
+     tam oturarak teker koyar.
+
+
+================================================================================
+YENILIKLER (v53)
+================================================================================
+1. GELISMIS YOGUN BASKI ATISI (SUPPRESSIVE FIRE):
+   - Sifir gecikme (0.02 sn) ile hedef bolgeye coklu yaylim/supurme atisi acilir.
+   - Gorunmez hedef kilidi + aktif `forceWeaponFire` + otomatik mermi yenileme
+     ile ekip mermisi bitmeden bolgeyi kesintisiz baski altinda tutar.
+   - Hedef bolgedeki dusman AI'larin baski seviyesini (`setSuppression 1`)
+     artirarak siperden kafalarini kaldirmalarini engeller.
+
+2. OTOMATIK ARAC ISINLANMA (AUTO VEHICLE TP) & YAKIN TAKIP ISINLANMASI:
+   - Herhangi bir araca veya helikoptere bindiginiz anda grubunuzdaki tum askerler
+     otomatik olarak aracin bos koltuklarina (Nisanci, Komutan, Kargo) isinlanir;
+     aractan indiginizde de otomatik olarak yaniniza inerler.
+   - Yaya iken grubunuzdan 75m (ayarlanabilir: 50m / 75m / 110m / 150m) fazla
+     uzaklastiginizda ekip uyeleri takilmadan otomatik yaniniza isinlanir.
+   - [Num 7] Takim Komuta Menusunden bu ozellikleri acip kapatabilir veya tek
+     tikla "ANINDA YANIMA TP" butonunu kullanabilirsiniz.
+
+3. TAHLIYE HELIKOPTERI (EVAC) ANTI-HOVER & STABIL INIS DUZELTMESI:
+   - Helikopterin hedef ustunde 15-20 metre havada asili kalmasina yol acan AI
+     FSM/engelleri devre disi birakildi ve 28m yaricaptaki agac/cali/taslar temizlendi.
+   - Aktif dikey alcalma ve govde dengeleme (`setVectorUp [0, 0, 1]`) kontrolcusu
+     ile helikopter havada beklemeden yumusak sekilde teker koyar, ekibi otomatik
+     indirir ve kalkip bolgeden ayrilir.
+================================================================================
+
+====================================================================
+AFGANISTAN SIMULATOR (SEFROU-RAMAL / WESTERN SAHARA DLC) KURULUM REHBERI
+====================================================================
+
+1. BELGELER KLASORUNE DIREKT KURULUM:
+   - ZIP icerisindeki "AFGANISTANSIMULATOR.SefrouRamal" klasorunu dogrudan:
+     Belgeler\Arma 3\mpmissions\
+     (veya tek kisilik oynamak icin Belgeler\Arma 3\missions\)
+     dizinine atin.
+   - Arma 3'u acip Multiplayer (veya Scenarios) kismindan Sefrou-Ramal
+     haritasini secerek baslatin.
+
+2. YENI DUZENLENEN ALTYAPI OZELLIKLERI (v33):
+   - CATISMA BOLGE ELE GECIRME SISTEMI ([Numpad 1] ve [Numpad 8]):
+     * VIP kurtarma/avlama gorevleri kaldirildi; yerine meskun mahal ve
+       taktik catisma bolgelerini ele gecirme (Sector Capture) gorevleri
+       eklendi.
+     * Bolge merkezinde bayrak diregi, kum torbasi tahkimati, bina ici
+       savunma birlikleri, zirhli destek ve %45 hakimiyette gelen dusman
+       karsi taarruz takviye dalgasi bulunur.
+   - DUSMAN OLMAMA SORUNU COZULDU (scripts\enemy_patrols.sqf):
+     * Gorev basladiginda Sefrou-Ramal yerlesimlerinde ve oyuncunun
+       480-750m cevresinde otomatik olarak dusman devriyeleri ve zirhli
+       aracli garnizonlar olusturulur.
+     * Sahadaki aktif dusman sayisi 12'nin altina dustugunde otomatik
+       takviye devriye sevk edilir.
+   - TAM YETKILI ZEUS MENUSU ([Numpad 0]):
+     * [Numpad 0] tusuna veya fare tekerlegi aksiyon menusune eklenen
+       "ZEUS KOMUTA & TANRI MODU MENUSU (Num 0)" ile:
+       - Tek tikla 3D Arma 3 Zeus (Curator) kamerasini acabilirsiniz.
+       - Canli haritadan nokta secip OPFOR / BLUFOR mangasi veya zirhli
+         arac indirebilir, hava saldirisi atabilir, bolge temizleyebilir,
+         Olumsuzluk (God Mode) acip kapatabilir, isinlanabilir ve gece/gunduz
+         saatini degistirebilirsiniz.
+
+3. TUS KISAYOLLARI (NUMPAD + FARE TEKERLEGI MENUSU):
+   - [Numpad 1] : Komuta Merkezi & Catisma Bolge Ele Gecirme
+   - [Numpad 2] : Roleplay (RP) Menusu
+   - [Numpad 3] : Kenevir & Uretim Menusu
+   - [Numpad 4] : Gerilla / Orgut & Sivil Yaptirim Menusu
+   - [Numpad 5] : Moral, Ev Bombalama, Canli Bomba, CIA & BLUFOR Us
+   - [Numpad 6] : Cephe Hatti & Takviye Destek Paneli
+   - [Numpad 7] : Canli Bomba / Yelek Menusu
+   - [Numpad 8] : BLUFOR (ABD) & OPFOR Ozel Kuvvetler Bolge Ele Gecirme
+   - [Numpad 9] : Taktiksel CQB Animasyon & Silah Askisi
+   - [Numpad 0] : Zeus Komuta & Tanri Modu Menusu
+   - [Numpad /] : Silahli Drone / AC-130 Termal Kamera & Lazersiz Atis Paneli
+   * Ayrica tum menulere oyun ici Fare Tekerlegi (Scroll) aksiyon menusunden de erisilebilir.
+
+
+================================================================================
+v36 YENI OZELLIKLER & GUNCELLEMELER:
+1. GBU-12 & HELLFIRE NOKTA ATISI (AKTIF GUDUM):
+   - Drone kamerasinda ([Numpad /]) nisangahin tam baktigi 3D noktaya veya altindaki
+     dusman birimine (14m yaricap otomatik kilit) aktif gudum ile duser; uzaga
+     gitme sorunu tamamen giderildi.
+2. RADYO KULESI ELE GECIRME & DRONE KILIDI:
+   - Baslangicta [Numpad /] Drone Paneli kilitlidir. Haritada otomatik olusan Radyo
+     Kulesi gorevlerini tamamlayarak her kule basina +1 Drone Kamerasi acma
+     hakki kazanirsiniz.
+3. BLUFOR & OPFOR OTOMATIK YAPAY ZEKA TAKVIYESI:
+   - Hangi takimdaysaniz (BLUFOR veya OPFOR), herhangi bir goreve girdiginizde
+     takiminiza ait 6 kisilik tam donanimli taarruz mangasi otomatik spawn olur
+     ve hedef bolgeye saldiri (SAD) baslatir.
+4. AGRESIF FPS BOOST:
+   - Cim/arazi detayi (setTerrainGrid 50), gorus mesafesi (1350m), dinamik
+     simulasyon ve 35 saniyelik otomatik ceset/enkaz/bos grup temizligi aktif.
+================================================================================
+
+================================================================================
+v38 YENI OZELLIKLER & DOKTRIN GUNCELLEMELERI:
+1. TEK PARCA LAMBS DANGER AYARLARI (cba_settings.sqf):
+   - Tum LAMBS Danger parametreleri bolunmeden tek parca halinde gorev kok
+     dizinindeki "cba_settings.sqf" dosyasina eklendi.
+2. NATO (BLUFOR) KLASIK KONVANSIYONEL DOKTRINI:
+   - BLUFOR birlikleri "ABD" doktrini ile yuksek baski atesi, disiplinli
+     siper kullanimi, yarali kurtarma (TCCC) ve sicrayarak ilerleme (bounding)
+     taktikleriyle hareket eder.
+3. OPFOR ASIMETRIK GERILLA & TERORIST DOKTRINI:
+   - Yalnizca OPFOR (East) tarafi yollara komutali/yakinlik tetikli EYP (IED)
+     yerlestirir ve saflarindan gizlice suzulen canli bombalar (PBIED) cikarir.
+   - Sahte geri cekilme, yemleme ve pusu taktikleri aktif edilmis, teslim
+     olma kapatilmistir.
+================================================================================
+
+================================================================================
+v39 YENI OZELLIKLER & GUNCELLEMELER:
+1. CUP VEHICLES UH-60 BLACK HAWK TAHLIYE HELIKOPTERI (scripts\heli_evac.sqf):
+   - Tahliye (EVAC) cagrildiginda CUP modundaki UH-60 Black Hawk serisi
+     (CUP_B_UH60M_US / CUP_B_UH60M_FFV_US / CUP_B_UH60L_US) otomatik algilanir
+     ve tahliye helikopteri olarak gorevlendirilir. CUP yuklu degilse hata
+     vermemesi icin otomatik Ghost Hawk yedegi korunmustur.
+================================================================================
+
+================================================================================
+v40 YENI OZELLIKLER & GUNCELLEMELER:
+1. DIREKT NOKTA INISLI CUP UH-60 TAHLIYE HELIKOPTERI (scripts\heli_evac.sqf):
+   - Helikopterin havada asili kalma sorunu tamamen giderildi. Haritada
+     isaretlediginiz tam koordinata helipad kurulur, pilotun hedef/ates
+     korkusu kapatilir ve 140m yaklastiginda direkt teker koymaya zorlanir.
+2. cba_settings.sqf KALDIRILDI - TAM SENARYO TABANLI DOKTRIN AI:
+   - Gorev icinde hicbir harici cba_settings.sqf dosyasina ihtiyac duymadan
+     dogrudan SQF senaryo motoruyla calisir:
+   - BLUFOR (Amerikan Ozel Kuvvetleri / US SOF Doktrini): Az kisiyle kalabalik
+     dusmana meydan okuyan yuksek cesaret (1.0), cok yuksek isabet orani
+     (0.86-0.96), dusuk geri tepme ve sifira yakin titreme.
+   - OPFOR (Asimetrik Terorist / Gerilla Doktrini): Full kafa cikarmama
+     (siperde yatma/cokme), isabet yerine yogun destek/baski atisi
+     (doSuppressiveFire), yollara EYP (IED) tuzaklama ve gizli canli bomba.
+================================================================================
+
+================================================================================
+v41 YENI OZELLIKLER & GUNCELLEMELER:
+1. TAKILMASIZ INIS + OTOMATIK IPLE INIS (FAST-ROPE) + OTOMATIK INDIRME:
+   - Helikopter isaretlediginiz bolgedeki en uygun duz ve engelsiz noktayi
+     secer, inis alanindaki kucuk cali/cit engellerini temizler ve duzgun
+     inis yapmaya zorlanir.
+   - Eger arazi/bina nedeniyle havada takili kalirsa otomatik halat (rope)
+     sarkitilir ve yaninizdaki tum grupla birlikte HICBIR TUSA BASMADAN
+     iple yumusakca yere indirilirsiniz.
+   - Helikopter takilmadan yere teker koydugunda da HICBIR TUSA BASMADAN
+     yaninizdaki grupla birlikte otomatik olarak helikopterden indirilirsiniz.
+================================================================================
+
+================================================================================
+v42 YENI OZELLIKLER & GUNCELLEMELER:
+1. GERCEKCI RAGDOLL, GBU BOMBASI FIRLATMA & VURULMA REAKSIYONLARI (scripts\ragdoll_physics.sqf):
+   - GBU-12 ve agir bomba patlamalarinda dusmanlar fiziksel basinc dalgasiyla
+     havaya ucar (ragdoll).
+   - Oyuncu vuruldugunda sarsinti ve kisa ragdoll tepkisi yasar; yapay zeka
+     vuruldugunda ise gercekci vurulma animasyonuna girip yere duser.
+2. SAHARA MAP EKSTREM FPS & TEXTURE OPTIMIZASYONU (scripts\map_optimizer.sqf):
+   - Dinamik golgeler kapatildi, Sahara detay doku harmanlamasi (DetailMapBlend),
+     gereksiz tas/cali/clutter objeleri temizlendi ve 38 FPS altinda otomatik
+     gorus mesafesi dengeleyici eklendi.
+3. STABIL TAHLIYE HELIKOPTERI (scripts\heli_evac.sqf):
+   - Havada sabit durma/takilma kaldirildi; eski waypointler temizlenip
+     isaretlenen noktaya kesintisiz ve stabil ucusla giderek yumusak inis yapar,
+     oyuncu ve grubu tus basmadan otomatik indirir.
+4. KASK USTU GOPRO ACTION CAMERA MODU (scripts\gopro_camera_client.sqf):
+   - [Numpad *] tusu veya Fare Tekerlegi Menusu ile kask yanina monteli genis
+     acili GoPro kamerasi acilir; [Numpad -] ile Kask / Gogus / Ust acilara
+     gecilir.
+================================================================================
+
+================================================================================
+v43 YENI OZELLIKLER & GUNCELLEMELER:
+1. TAM HAREKETLI & ZERO-HUD GOPRO KAMERA MODU (scripts\gopro_camera_client.sqf):
+   - [Numpad *] tusuyla acilir. Oyunun kendi 1. sahis hareket, mouse bakis,
+     egilme (X/C), yatma (Z), saga/sola yatma (Q/E) ve silah altyapisini %100
+     birebir kullanir (hareket kilidi tamamen kaldirildi).
+   - GoPro acikken sag taraftaki silah degistirme menusu dahil TUM HUD'u
+     otomatik gizler (showHUD false); kapatinca eski HUD'u geri getirir.
+   - Silah eldeyken kamerayi silahin baktigi yone hizalar ([Num -] ile mod degisir).
+2. IP GIBI ULTRA BELIRGIN MERMI TRACER MODU (scripts\bullet_tracer_client.sqf):
+   - Silahi her siktiginizda namludan hedefe kadar kesintisiz, parlak ip gibi
+     uzanan 3D tracer izi cizer. Dusman atislarinda da merminin nereden
+     geldigini net gosterir. [Numpad +] ile acilip kapatilabilir.
+3. DETAYLI TAKIM & MANGA KOMUTA MENUSU (scripts\squad_command_client.sqf):
+   - [Numpad 7] tusu veya Fare Tekerlegi Menusu ile acilir.
+   - Tekil asker veya tum ekip secimiyle Kama/Hat/Kol/Elmas formasyonlari,
+     Ayakta/Comel/Yat duruslari, Serbest Atis/Gizli Sizma/Teyakkuz kurallari,
+     haritadan intikal ve baski atisi emirleri, araca binme/inme, tedavi ve
+     cephane ikmali yapilabilir.
+================================================================================
+
+================================================================================
+v44 YENI OZELLIKLER & GUNCELLEMELER:
+1. KASK USTU GOPRO KAMERA FIXI (scripts\gopro_camera_client.sqf):
+   - Oyunun standart 1. sahis goz kamerasindan cikarak dogrudan kaskin sag
+     yanina/ustune monteli GoPro perspektifine gecer (kask kenari ve silah
+     kadrajda gorunur).
+   - HUD kapatma kaldirildi: GoPro acikken bile sag taraftaki fare tekerlegi
+     menusunden araca binme, kapi acma ve tum komutlar eksiksiz calisir.
+   - [Numpad *] ile acilir/kapanir, [Numpad -] ile Kask Yan / Kask Ust / Gogus
+     montaj acilari arasinda gecis yapilir.
+2. PARLAK YESIL IP TRACER MODU (scripts\bullet_tracer_client.sqf):
+   - Ates edildiginde namludan hedefe kadar 5 katmanli parlak neon-yesil ip
+     gibi 3D iz birakir. [Numpad +] ile acilip kapatilabilir.
+================================================================================
+
+================================================================================
+v45 YENI OZELLIKLER & GUNCELLEMELER:
+1. GOPRO KAMERASINDA %100 NATIVE ARMA 3 HAREKET ALTYAPISI (scripts\gopro_camera_client.sqf):
+   - Harici kamera degisikligi kaldirildi; GoPro moduna ([Numpad *]) gectiginizde
+     oyunun kendi yurume, kosma, mouse bakis, egilme, yatma, nisan alma ve
+     araca binme altyapisi birebir calisir.
+   - HUD ve sag taraftaki tekerlek menusu tamamen acik kalir.
+2. ON GOGUS ZIRH (PLATE CARRIER) SILAH SLING HIZALAMASI (scripts\weapon_sling.sqf):
+   - Silah slinge alindiginda ([H] tusu veya tekerlek menusu) taarruz tufegi
+     gogus zirhinin ust-orta bolgesine tam oturacak sekilde konumlandirildi.
+================================================================================
+
+================================================================================
+v46 YENI OZELLIKLER & GUNCELLEMELER:
+1. YENILENMIS ON GOGUS ZIRH (PLATE CARRIER) TACTICAL SLING (scripts\weapon_sling.sqf):
+   - Silahin sirt/arka cantaya asilmasi tamamen iptal edildi; [H] tusuna veya
+     tekerlek menusune bastiginizda ya da tabancaya gectiginizde tufek
+     dogrudan on taraftaki gogus zirhinin on plakasina (dipcik sag omuzda,
+     namlu capraz asagi-sola bakacak sekilde) sifir boslukla kilitlenir.
+   - Araca binerken ve inerken otomatik gizleme/geri yukleme korumasi eklendi.
+2. GERCEK GOPRO KASK KAMERASI & DEGISKEN KAMERA MODLARI (scripts\gopro_camera_client.sqf):
+   - Arma 3'un standart 1. sahis goz kamerasindan cikarak kask ve zirh uzerine
+     monteli gercek genis acili GoPro kamerasina gecer.
+   - Arma 3'un kendi hareket altyapisi (yurume, kosma, egilme, yatma, Q/E,
+     mouse bakis, ates etme) ve araca binme/inme tekerlek menusu %100 birebir
+     calisir; sag tikla nisan alindiginda otomatik nisangaha gecer.
+   - [Numpad *] ile acilir/kapanir, [Numpad -] ile 4 farkli kamera acisi
+     (Kask Sag Yan / Kask Tepe NVG / Gogus Zirhi / Omuz Taktik) arasinda
+     gecis yapilir.
+================================================================================
+
+================================================================================
+v47 YENI OZELLIKLER & FIXLER:
+1. GOPRO KASK KAMERASI TAM HAREKET, MOUSE BAKIS & ATES FIXI (scripts\gopro_camera_client.sqf):
+   - GoPro kamerasindayken ([Numpad *]) mouse ile SAGA-SOLA donme ve YUKARI-ASAGI
+     bakma eksiksiz aktif edildi; karakterin govdesi ve silahi baktiginiz yone
+     doner.
+   - W/A/S/D yurume-kosma (+Shift), Q/E saga-sola egilme (Lean), X/C comelme,
+     Z yere yatma, R sarjor degistirme ve SOL TIK ile baktiginiz her aciya
+     ates etme eklendi.
+   - Sag tikla nisan alindiginda silah durbunune gecer, birakildiginda tekrar
+     GoPro kamerasina doner; tekerlek menusuyle araca binip inebilirsiniz.
+2. ON GOGUS ZIRH (PLATE CARRIER) TACTICAL SLING FIXI (scripts\weapon_sling.sqf):
+   - Kemik ekseni hatasi (silahin sirt/canta tarafina kaymasi) duzeltildi;
+     karakterin model uzayinda (+Y on gogus) dogrudan gogus zirhinin on
+     plakasina tam yapisik sekilde sabitlendi.
+================================================================================
+
+================================================================================
+v48 YENI OZELLIKLER & DUZENLEMELER:
+1. GOPRO KASK KAMERASI TAMAMEN KALDIRILDI:
+   - GoPro kamera betigi ve tum tus/tekerlek menusu kisayollari gorevden
+     tamamen silindi; oyun standart Arma 3 kamera yapisina dondu.
+2. YUKSEK BELIRGINLIKLI ACE3 MERMI TRACER SISTEMI (scripts\bullet_tracer_client.sqf):
+   - Yapay 3D cizgi efekti kaldirildi; dogrudan ACE3'un kendi mermi tracer
+     (ace_tracers / ACE_B_*_Tracer) motoru kullanildi.
+   - Silahinizda normal (izsiz) sarjor takili olsa bile her atista gercek
+     ACE3 tracer mermisi ateslenir ve cift cekirdek senkronizasyonuyla
+     uzak mesafeden bile cok parlak ve net gorunur ([Numpad +] ile ac/kapa).
+================================================================================
+
+================================================================================
+v49 YENI OZELLIKLER & EFEKT MODU:
+1. ASIRI BELIRGIN KIRMIZI ACE3 MERMI TRACER SISTEMI (scripts\bullet_tracer_client.sqf):
+   - Oyuncu, dost ve dusman (OPFOR/BLUFOR) fark etmeksizin ateslenen her
+     mermiyi 3 katmanli senkronize KIRMIZI ACE3 Tracer cekirdegine
+     (ACE_B_*_Ball_Tracer_Red) ve kirmizi balistik isik halesine donusturur.
+   - Dusmanin hangi tepeden, pencereden veya calidan ates ettigi gunduz
+     gozuyle bile mermi izinden aninda gorulur ([Numpad +] ile ac/kapa).
+2. DEVASA GERCEKCI NAMLU ALEVI (MUZZLE FLASH MODU):
+   - Silah her sikildiginda namlu ucunda beyaz-sari sicak cekirdekli, genis
+     turuncu-altin alev topu, ileri dogru alev konisi, cevreye vuran guclu
+     alev isigi (lightpoint) ve barut dumani olusturur.
+================================================================================
+
+================================================================================
+v50 YENI OZELLIKLER & EFEKT GUNCELLEMESI:
+1. MUZZLE FLASH & ACE TRACER KALDIRILDI -> GERCEKCI GORUNUR TRACER:
+   - Ekstra namlu alevi (Muzzle Flash) ve ACE tracer mermi degistirme
+     tamamen kaldirildi.
+   - Yerine her karede merminin gercek balistik yolunu takip eden, parlak
+     kirmizi govdeli ve sicak beyaz-altin cekirdekli yuksek gorunurluklu
+     3D tracer izi eklendi ([Numpad +] ile ac/kapa).
+2. YOGUN NAMLU DUMANI (HEAVY MUZZLE SMOKE):
+   - Silah her sikildiginda namlu ucundan ileri dogru firlayan ve havada
+     asili kalan yogun barut dumani bulutu olusturur.
+3. KAN KALDIRILDI -> GERCEKCI DUST & SMOKE HIT EFFECT:
+   - Oyuncu veya NPC vuruldugunda kan yerine kiyafet ve ekipman uzerinden
+     toz ve duman bulutu (Dust + Smoke Hit Effect) cikar.
+================================================================================
+
+================================================================================
+v51 YENI OZELLIKLER & FIXLER:
+1. DENGELI NAMLU DUMANI (MUZZLE SMOKE OPTİMİZASYONU):
+   - Asiri yogun namlu dumani azaltilarak nisan alirken gorusu kapatmayan,
+     gercekci hafif-orta barut dumani seviyesine ayarlandi.
+2. HIZLI ACE ARSENAL ACILISI:
+   - Gorev acilisinda arka planda ACE Arsenal onbelleklemesi ve lokal sandik
+     yapisi eklenerek ACE Arsenal butonuna basildigindaki gecikme/donma
+     giderildi.
+3. GARANTILI RESPAWN FIXI (description.ext & mp_respawn_arsenal.sqf):
+   - Haritada respawn_west / respawn_east marker'lari eksik olsa bile otomatik
+     olusturma, 6 saniyelik otomatik forceRespawn korumasi ve ACE Medical uzun
+     sureli bayginlik kilidi cozumu eklendi.
+================================================================================
+
+================================================================================
+v52 YENI OZELLIKLER & GELISTIRMELER:
+1. SIFIR GECIKMELI GELISMIS SUPPRESSIVE FIRE (BASKI ATISI) MOTORU ([Num 7]):
+   - Haritadan tikladiginiz konuma veya baktiginiz noktaya ekip/secili asker
+     0.06 saniye icinde gecikmesiz olarak doner ve seri baski atisi (forceWeaponFire
+     + doSuppressiveFire hibrit motoru) baslatir.
+   - Hedef cevresinde 7m genisliginde gercekci yaylim taramasi yapar; mermi biterse
+     otomatik sarjor ikmali yapar.
+   - [Num 7] menusune "BAKTIGIM YERE ANINDA ATES AC", "BASKI SURESI (10s/20s/35s/SUREKLI)"
+     ve "ATES KES" kontrolleri eklendi.
+================================================================================

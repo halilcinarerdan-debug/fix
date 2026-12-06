@@ -1,0 +1,39 @@
+author = "Gokhan";
+onLoadName = "AFGANISTAN SIMULATOR - SEFROU-RAMAL";
+onLoadMission = "Sahara DLC Catisma Bolge Ele Gecirme, Cift Tarafli Ozel Kuvvetler & Zeus Altyapi";
+
+respawn = "BASE";
+respawnDelay = 4;
+respawnOnStart = -1;
+respawnDialog = 0;
+respawnTemplates[] = {"Counter"};
+disabledAI = 1;
+enableDebugConsole = 1;
+
+corpseManagerMode = 1;
+corpseLimit = 8;
+corpseRemovalMinTime = 25;
+corpseRemovalMaxTime = 60;
+wreckManagerMode = 1;
+wreckLimit = 3;
+wreckRemovalMinTime = 45;
+wreckRemovalMaxTime = 90;
+
+class RscMapControl;
+
+#include "scripts\sandbox_gui.hpp"
+#include "scripts\roleplay_gui.hpp"
+#include "scripts\cartel_gui.hpp"
+#include "scripts\insurgent_gui.hpp"
+#include "scripts\ops_gui.hpp"
+#include "scripts\war_gui.hpp"
+#include "scripts\dealer_vest_gui.hpp"
+#include "scripts\specops_gui.hpp"
+#include "scripts\tactical_anim_gui.hpp"
+#include "scripts\zeus_gui.hpp"
+#include "scripts\drone_gunship_gui.hpp"
+#include "scripts\squad_command_gui.hpp"
+
+class RscTitles {
+    #include "scripts\drone_gunship_hud.hpp"
+};
