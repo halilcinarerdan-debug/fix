@@ -1,0 +1,237 @@
+--- Üniformalar (CfgWeapons)
+Eski Sınıf: Ortadogu_Milis_Uniform ---> Yeni Sınıf: uniform_1
+Eski Sınıf: Ortadogu_IS_Desert ---> Yeni Sınıf: uniform_2      (önceki numara: uniform_8)
+Eski Sınıf: Ortadogu_IS_Urban ---> Yeni Sınıf: uniform_3      (önceki numara: uniform_9)
+Eski Sınıf: Ortadogu_IS_Jungle ---> Yeni Sınıf: uniform_4      (önceki numara: uniform_10)
+Eski Sınıf: Ortadogu_IS_Casual ---> Yeni Sınıf: uniform_5      (önceki numara: uniform_11)
+Eski Sınıf: Ortadogu_IS_Casual2 ---> Yeni Sınıf: uniform_6      (önceki numara: uniform_12)
+Eski Sınıf: Ortadogu_IS_Jacket2 ---> Yeni Sınıf: uniform_7      (önceki numara: uniform_14)
+Eski Sınıf: Ortadogu_Disdasha_1 ---> Yeni Sınıf: uniform_11      (önceki numara: uniform_18)
+Eski Sınıf: Ortadogu_Disdasha_2 ---> Yeni Sınıf: uniform_12      (önceki numara: uniform_19)
+Eski Sınıf: Ortadogu_Disdasha_3 ---> Yeni Sınıf: uniform_13      (önceki numara: uniform_20)
+--- Üniforma taşıyıcıları (CfgVehicles)
+Eski Sınıf: Ortadogu_Kiyafet_Tasiyici ---> Yeni Sınıf: uniform_1_carrier
+Eski Sınıf: Ortadogu_IS_Assault ---> Yeni Sınıf: uniform_2_carrier      (önceki numara: uniform_8_carrier)
+Eski Sınıf: Ortadogu_IS_Support ---> Yeni Sınıf: uniform_3_carrier      (önceki numara: uniform_9_carrier)
+Eski Sınıf: Ortadogu_IS_Sniper ---> Yeni Sınıf: uniform_4_carrier      (önceki numara: uniform_10_carrier)
+Eski Sınıf: Ortadogu_IS_Driver ---> Yeni Sınıf: uniform_5_carrier      (önceki numara: uniform_11_carrier)
+Eski Sınıf: Ortadogu_IS_Mortar ---> Yeni Sınıf: uniform_6_carrier      (önceki numara: uniform_12_carrier)
+Eski Sınıf: Ortadogu_IS_UAV ---> Yeni Sınıf: uniform_7_carrier      (önceki numara: uniform_14_carrier)
+Eski Sınıf: Ortadogu_Disdasha_Tasiyici1 ---> Yeni Sınıf: uniform_11_carrier      (önceki numara: uniform_18_carrier)
+Eski Sınıf: Ortadogu_Disdasha_Tasiyici2 ---> Yeni Sınıf: uniform_12_carrier      (önceki numara: uniform_19_carrier)
+Eski Sınıf: Ortadogu_Disdasha_Tasiyici3 ---> Yeni Sınıf: uniform_13_carrier      (önceki numara: uniform_20_carrier)
+--- Yelekler (CfgWeapons)
+Eski Sınıf: Ortadogu_KR_Vest ---> Yeni Sınıf: vest_1      (önceki numara: vest_4)
+--- Başlıklar (CfgWeapons)
+Eski Sınıf: Ortadogu_Milis_Shemag ---> Yeni Sınıf: headgear_1
+Eski Sınıf: Ortadogu_Helmet_GoPro ---> Yeni Sınıf: headgear_2
+Eski Sınıf: Ortadogu_Helmet_Armband_Blue ---> Yeni Sınıf: headgear_3
+Eski Sınıf: Ortadogu_Helmet_Armband_Blue_L ---> Yeni Sınıf: headgear_4
+Eski Sınıf: Ortadogu_Helmet_Armband_Blue_M ---> Yeni Sınıf: headgear_5
+Eski Sınıf: Ortadogu_Helmet_Armband_Green ---> Yeni Sınıf: headgear_6
+Eski Sınıf: Ortadogu_Helmet_Armband_Green_L ---> Yeni Sınıf: headgear_7
+Eski Sınıf: Ortadogu_Helmet_Armband_Green_M ---> Yeni Sınıf: headgear_8
+Eski Sınıf: Ortadogu_Helmet_Armband_Orange ---> Yeni Sınıf: headgear_9
+Eski Sınıf: Ortadogu_Helmet_Armband_Orange_L ---> Yeni Sınıf: headgear_10
+Eski Sınıf: Ortadogu_Helmet_Armband_Orange_M ---> Yeni Sınıf: headgear_11
+Eski Sınıf: Ortadogu_Helmet_Armband_White ---> Yeni Sınıf: headgear_12
+Eski Sınıf: Ortadogu_Helmet_Armband_White_L ---> Yeni Sınıf: headgear_13
+Eski Sınıf: Ortadogu_Helmet_Armband_White_M ---> Yeni Sınıf: headgear_14
+Eski Sınıf: Ortadogu_Headband_Hamas ---> Yeni Sınıf: headgear_15      (önceki numara: headgear_21)
+Eski Sınıf: Ortadogu_Headband_ISIS ---> Yeni Sınıf: headgear_16      (önceki numara: headgear_22)
+Eski Sınıf: Ortadogu_Shemag_Red ---> Yeni Sınıf: headgear_17      (önceki numara: headgear_23)
+Eski Sınıf: Ortadogu_Shemag_Black ---> Yeni Sınıf: headgear_18      (önceki numara: headgear_24)
+Eski Sınıf: Ortadogu_Pakol_Grey ---> Yeni Sınıf: headgear_19      (önceki numara: headgear_25)
+--- Eldivenler (CfgVehicles)
+Eski Sınıf: Mech ---> Yeni Sınıf: gloves_1
+Eski Sınıf: Mech2 ---> Yeni Sınıf: gloves_2
+Eski Sınıf: Mech3 ---> Yeni Sınıf: gloves_3
+Eski Sınıf: Mech5 ---> Yeni Sınıf: gloves_4
+Eski Sınıf: Mech6 ---> Yeni Sınıf: gloves_5
+Eski Sınıf: Mech8 ---> Yeni Sınıf: gloves_6
+Eski Sınıf: Mech9 ---> Yeni Sınıf: gloves_7
+Eski Sınıf: Mech10 ---> Yeni Sınıf: gloves_8
+Eski Sınıf: Mech11 ---> Yeni Sınıf: gloves_9
+Eski Sınıf: Mech12 ---> Yeni Sınıf: gloves_10
+Eski Sınıf: Mech13 ---> Yeni Sınıf: gloves_11
+Eski Sınıf: Mech14 ---> Yeni Sınıf: gloves_12
+Eski Sınıf: Mechm ---> Yeni Sınıf: gloves_13
+Eski Sınıf: Mechm1 ---> Yeni Sınıf: gloves_14
+Eski Sınıf: Mechm3 ---> Yeni Sınıf: gloves_15
+Eski Sınıf: Mechm4 ---> Yeni Sınıf: gloves_16
+Eski Sınıf: Mechm5 ---> Yeni Sınıf: gloves_17
+Eski Sınıf: Mechm6 ---> Yeni Sınıf: gloves_18
+--- NVG / Gözlük (CfgWeapons)
+Eski Sınıf: bcb_gopro_hero8 ---> Yeni Sınıf: nvg_1
+Eski Sınıf: Ortadogu_Armband_Blue ---> Yeni Sınıf: nvg_2
+Eski Sınıf: Ortadogu_Armband_Blue_L ---> Yeni Sınıf: nvg_3
+Eski Sınıf: Ortadogu_Armband_Blue_M ---> Yeni Sınıf: nvg_4
+Eski Sınıf: Ortadogu_Armband_Green ---> Yeni Sınıf: nvg_5
+Eski Sınıf: Ortadogu_Armband_Green_L ---> Yeni Sınıf: nvg_6
+Eski Sınıf: Ortadogu_Armband_Green_M ---> Yeni Sınıf: nvg_7
+Eski Sınıf: Ortadogu_Armband_Orange ---> Yeni Sınıf: nvg_8
+Eski Sınıf: Ortadogu_Armband_Orange_L ---> Yeni Sınıf: nvg_9
+Eski Sınıf: Ortadogu_Armband_Orange_M ---> Yeni Sınıf: nvg_10
+Eski Sınıf: Ortadogu_Armband_White ---> Yeni Sınıf: nvg_11
+Eski Sınıf: Ortadogu_Armband_White_L ---> Yeni Sınıf: nvg_12
+Eski Sınıf: Ortadogu_Armband_White_M ---> Yeni Sınıf: nvg_13
+--- NVG / Gözlük - Oakley (CfgVehicles)
+Eski Sınıf: G_Mechm ---> Yeni Sınıf: nvg_14
+Eski Sınıf: G_Mechm1 ---> Yeni Sınıf: nvg_15
+Eski Sınıf: G_Mechm2 ---> Yeni Sınıf: nvg_16
+
+=== KALDIRILAN SINIFLAR (paketten çıkarıldı) ===
+Kaldırıldı: Ortadogu_KR_Uniform_A   (önceki numara: uniform_8)
+Kaldırıldı: Ortadogu_KR_Uniform_Z   (önceki numara: uniform_9)
+Kaldırıldı: Ortadogu_KR_Uniform_ZZ   (önceki numara: uniform_10)
+Kaldırıldı: Ortadogu_KR_Assault   (önceki numara: uniform_8_carrier)
+Kaldırıldı: Ortadogu_KR_Assault_Z   (önceki numara: uniform_9_carrier)
+Kaldırıldı: Ortadogu_KR_Assault_ZZ   (önceki numara: uniform_10_carrier)
+NOT: uniform_8, uniform_9, uniform_10 numaraları BİLEREK boş bırakıldı (kalan sınıflar yeniden numaralandırılmadı).
+Kaldırıldı: Ortadogu_IR_Uniform   (önceki numara: uniform_2)
+Kaldırıldı: Ortadogu_IR_Assault   (önceki numara: uniform_2_carrier)
+Kaldırıldı: Ortadogu_IR_SWAT_Uniform   (önceki numara: uniform_3)
+Kaldırıldı: Ortadogu_IR_SWAT   (önceki numara: uniform_3_carrier)
+Kaldırıldı: Ortadogu_IR_ISOF_Uniform   (önceki numara: uniform_4)
+Kaldırıldı: Ortadogu_IR_ISOF   (önceki numara: uniform_4_carrier)
+Kaldırıldı: Ortadogu_IR_Pilot_Uniform   (önceki numara: uniform_5)
+Kaldırıldı: Ortadogu_IR_Pilot   (önceki numara: uniform_5_carrier)
+Kaldırıldı: Ortadogu_IR_Police_Uniform   (önceki numara: uniform_6)
+Kaldırıldı: Ortadogu_IR_Police   (önceki numara: uniform_6_carrier)
+Kaldırıldı: Ortadogu_IR_Crew_Uniform   (önceki numara: uniform_7)
+Kaldırıldı: Ortadogu_IR_Crew   (önceki numara: uniform_7_carrier)
+Kaldırıldı: Ortadogu_IS_Jacket   (önceki numara: uniform_13)
+Kaldırıldı: Ortadogu_IS_AntiTank   (önceki numara: uniform_13_carrier)
+Kaldırıldı: Ortadogu_IR_Vest   (önceki numara: vest_1)
+Kaldırıldı: Ortadogu_IS_Vest   (önceki numara: vest_2)
+Kaldırıldı: Ortadogu_IS_Vest2   (önceki numara: vest_3)
+Kaldırıldı: Ortadogu_IR_Helmet   (önceki numara: headgear_15)
+Kaldırıldı: Ortadogu_IR_SWAT_Helmet   (önceki numara: headgear_16)
+Kaldırıldı: Ortadogu_IR_ISOF_Helmet   (önceki numara: headgear_17)
+Kaldırıldı: Ortadogu_IR_Pilot_Helmet   (önceki numara: headgear_18)
+Kaldırıldı: Ortadogu_KR_Helmet_A   (önceki numara: headgear_19)
+Kaldırıldı: Ortadogu_KR_Helmet_Z   (önceki numara: headgear_20)
+Kaldırıldı: Ortadogu_AssaultPack_Black   (önceki numara: backpack_1)
+Kaldırıldı: Ortadogu_MedicPack_Black   (önceki numara: backpack_2)
+Kaldırıldı: Ortadogu_Bergen_Black   (önceki numara: backpack_3)
+
+=== PAA DOSYALARI ===
+--- Data\Uniforms\
+Eski PAA: officer_hex_co.paa ---> Yeni PAA: uniform_1_co.paa
+Eski PAA: IS_desert.paa ---> Yeni PAA: uniform_2_co.paa
+Eski PAA: IS_urban.paa ---> Yeni PAA: uniform_3_co.paa
+Eski PAA: IS_jungle.paa ---> Yeni PAA: uniform_4_co.paa
+Eski PAA: IS_casual.paa ---> Yeni PAA: uniform_5_co.paa
+Eski PAA: IS_casual2.paa ---> Yeni PAA: uniform_6_co.paa
+Eski PAA: officer_shirt2.paa ---> Yeni PAA: uniform_7_co.paa
+Eski PAA: officer_pants2.paa ---> Yeni PAA: uniform_7_2_co.paa
+Eski PAA: CPS_disha_co.paa ---> Yeni PAA: uniform_11_co.paa   [KOPYALA - orijinali yerinde kalmalı]
+Eski PAA: CPS_disha_jacket_co.paa ---> Yeni PAA: uniform_12_co.paa   [KOPYALA - orijinali yerinde kalmalı]
+Eski PAA: CPS_disha3_co.paa ---> Yeni PAA: uniform_13_co.paa   [KOPYALA - orijinali yerinde kalmalı]
+--- Data\Vests\
+Eski PAA: KR_vest.paa ---> Yeni PAA: vest_1_co.paa
+--- Data\Headgear\
+Eski PAA: h_shemag_olive_co.paa ---> Yeni PAA: headgear_1_co.paa
+Eski PAA: hamas_co.paa ---> Yeni PAA: headgear_15_co.paa   [KOPYALA - orijinali yerinde kalmalı]
+Eski PAA: ISIS_co.paa ---> Yeni PAA: headgear_16_co.paa
+Eski PAA: c_shemag_red_co.paa ---> Yeni PAA: headgear_17_co.paa
+Eski PAA: solid_black_shemag_co.paa ---> Yeni PAA: headgear_18_co.paa
+--- Data\Gloves\
+Eski PAA: Mechamix_blk_co.paa ---> Yeni PAA: gloves_1_co.paa
+Eski PAA: Mechamix_tan_co.paa ---> Yeni PAA: gloves_2_co.paa
+Eski PAA: Mechamix_green_co.paa ---> Yeni PAA: gloves_3_co.paa
+Eski PAA: mechanix_mc_co.paa ---> Yeni PAA: gloves_4_co.paa
+Eski PAA: mechanix_black_co.paa ---> Yeni PAA: gloves_5_co.paa
+Eski PAA: pig_alpha_co.paa ---> Yeni PAA: gloves_6_co.paa
+Eski PAA: thegun_p_co.paa ---> Yeni PAA: gloves_7_co.paa
+Eski PAA: thegun_blk_co.paa ---> Yeni PAA: gloves_8_co.paa
+Eski PAA: thegun_co.paa ---> Yeni PAA: gloves_9_co.paa
+Eski PAA: thegun_tan_co.paa ---> Yeni PAA: gloves_10_co.paa
+Eski PAA: pig_alpha_g_co.paa ---> Yeni PAA: gloves_11_co.paa
+Eski PAA: mechanix_ins_co.paa ---> Yeni PAA: gloves_12_co.paa
+Eski PAA: Black_co.paa ---> Yeni PAA: gloves_13_co.paa
+Eski PAA: tan_co.paa ---> Yeni PAA: gloves_14_co.paa
+Eski PAA: Grey_co.paa ---> Yeni PAA: gloves_15_co.paa
+Eski PAA: MC_co.paa ---> Yeni PAA: gloves_16_co.paa
+Eski PAA: mpact_blk_co.paa ---> Yeni PAA: gloves_18_co.paa
+--- Data\NVG\
+Eski PAA: ui_gopro_hero8_icon_ca.paa ---> Yeni PAA: nvg_1_ca.paa
+Eski PAA: OKl2.paa ---> Yeni PAA: nvg_14_co.paa
+Eski PAA: OKL3_co.paa ---> Yeni PAA: nvg_15_co.paa
+Eski PAA: Okl.paa ---> Yeni PAA: nvg_16_co.paa   [KOPYALA - orijinali yerinde kalmalı]
+
+=== P3D DOSYALARI ===
+--- Data\Uniforms\
+Eski P3D: MEC_Dishdasha1.p3d ---> Yeni P3D: uniform_11.p3d
+Eski P3D: MEC_Dishdasha2.p3d ---> Yeni P3D: uniform_12.p3d
+Eski P3D: MEC_Dishdasha3.p3d ---> Yeni P3D: uniform_13.p3d
+--- Data\Headgear\
+Eski P3D: gopro_hero8.p3d ---> Yeni P3D: headgear_2.p3d
+Eski P3D: Cl_armband_blue.p3d ---> Yeni P3D: headgear_3.p3d
+Eski P3D: Cl_armband_blue_L.p3d ---> Yeni P3D: headgear_4.p3d
+Eski P3D: Cl_armband_blue_M.p3d ---> Yeni P3D: headgear_5.p3d
+Eski P3D: Cl_armband_green.p3d ---> Yeni P3D: headgear_6.p3d
+Eski P3D: Cl_armband_green_L.p3d ---> Yeni P3D: headgear_7.p3d
+Eski P3D: Cl_armband_green_M.p3d ---> Yeni P3D: headgear_8.p3d
+Eski P3D: Cl_armband_orange.p3d ---> Yeni P3D: headgear_9.p3d
+Eski P3D: Cl_armband_orange_L.p3d ---> Yeni P3D: headgear_10.p3d
+Eski P3D: Cl_armband_orange_M.p3d ---> Yeni P3D: headgear_11.p3d
+Eski P3D: Cl_armband_white.p3d ---> Yeni P3D: headgear_12.p3d
+Eski P3D: Cl_armband_white_L.p3d ---> Yeni P3D: headgear_13.p3d
+Eski P3D: Cl_armband_white_M.p3d ---> Yeni P3D: headgear_14.p3d
+Eski P3D: headband.p3d ---> Yeni P3D: headgear_15.p3d
+Eski P3D: MEC_Pakol.p3d ---> Yeni P3D: headgear_19.p3d
+--- Data\Gloves\
+Eski P3D: gloves.p3d ---> Yeni P3D: gloves_1.p3d
+Eski P3D: gloves_2.p3d ---> Yeni P3D: gloves_13.p3d
+Eski P3D: gloves_3.p3d ---> Yeni P3D: gloves_17.p3d
+--- Data\NVG\
+Eski P3D: gloves_4.p3d ---> Yeni P3D: nvg_14.p3d
+
+=== PAKETTEN ÇIKARILAN DOSYALAR (kaldırılan sınıflara ait) ===
+Kaldırıldı: KR_uniformA.paa
+Kaldırıldı: KR_uniformZ.paa
+Kaldırıldı: KR_uniformZ2.paa
+Kaldırıldı: IR_uniform.paa
+Kaldırıldı: swat_uniform.paa
+Kaldırıldı: isof_uniform.paa
+Kaldırıldı: pilot_uniform.paa
+Kaldırıldı: police_uniform.paa
+Kaldırıldı: officer_shirt.paa
+Kaldırıldı: officer_pants.paa
+Kaldırıldı: IR_vest.paa
+Kaldırıldı: IS_vest.paa
+Kaldırıldı: IS_vest2.paa
+Kaldırıldı: IR_helmet.paa
+Kaldırıldı: SWAT_helmet.paa
+Kaldırıldı: isof_helmet.paa
+Kaldırıldı: pilot_helmet.paa
+Kaldırıldı: KR_HelmetA.paa
+Kaldırıldı: KR_HelmetZ.paa
+Kaldırıldı: backpack2_compact_rgr_co.paa
+Kaldırıldı: backpack2_compact_medic_rgr_co.paa
+
+=== v3 EKLEME: ISIS_1.pbo (@Insurgent gear, yazar: Naanman) -> kişisel kullanım ===
+Eski Sınıf: ISIS_Puffer_BDU_Pants_OAKGloves_Merell_v2 ---> Yeni Sınıf: uniform_14
+Eski Sınıf: ISIS_Puffer_BDU_Pants_OAKGloves_Merell_v2 (CfgVehicles) ---> Yeni Sınıf: uniform_14_carrier
+Eski P3D: ISIS_Puffer_BDU_Pants_OAKGloves_Merell.p3d ---> Yeni P3D: Data\Uniforms\uniform_14.p3d
+Eski PAA: Texs\ISIS\C_ISIS_Pants_AOR1.paa ---> Yeni PAA: Data\Uniforms\uniform_14_co.paa
+Eski PAA: ISIL.paa ---> Yeni PAA: Data\Uniforms\uniform_14_ca.paa
+DOKULAR (p3d/rvmat içine gömülü, adları AYNI kalır): Data\Uniforms\uniform_14_tex\ (15 dosya)
+  -> p3d + 4 rvmat içindeki "isis_1\texs\isis" yolu MoveObject ile "z\ortadogu\Data\Uniforms\uniform_14_tex" yapıldı (UYGULANDI)
+
+=== v6 GERİ EKLENENLER (yedekte vardı, önceki paketten düşmüştü) - hepsi listelerin SONUNA eklendi, yedekteki ad/numaralarıyla ===
+Üniforma : uniform_21  "MGSR Robe" (turuncu)   + taşıyıcı: uniform_21_carrier
+Başlık   : headgear_26  "MSW Woodland Band"
+Başlık   : headgear_27  "MSW Tan Band"
+Başlık   : headgear_28  "MSW FSA Tan Band"
+Başlık   : headgear_29  "MSW FSA Olive Band"
+Başlık   : headgear_30  "MSW ISIS Black Band"
+Başlık   : headgear_31  "MGSR: Headbag"
+Başlık   : headgear_32  "Ortadogu Kol Bantı (IŞİD - Başlık)"   (model: Data\armband_isis.p3d)
+Başlık   : headgear_33  "Ortadogu Kol Bantı (Suriye - Başlık)" (model: Data\armband_syria.p3d)
+NVG      : nvg_17  "Ortadogu Kol Bantı (IŞİD - NVG)"
+NVG      : nvg_18  "Ortadogu Kol Bantı (Suriye - NVG)"
+NOT: Bu 10 öğenin dosyaları (p3d içine gömülü yolları yüzünden) yedekteki adlarıyla bırakıldı; numaralar kaydırılmadı.
+Eklenen dosya sayısı: 46 (Data\Uniforms\uniform_21*, Data\Headgear\headgear_26..31*, Data\armband_isis*, Data\armband_syria*, Data\armband_ins*).
+
